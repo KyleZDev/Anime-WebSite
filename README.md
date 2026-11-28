@@ -1,4 +1,4 @@
-# Manga Website
+# Mangá Website
 website for discovering, browsing, and reading manga online.
 
 ## Overview
